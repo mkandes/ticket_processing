@@ -14,5 +14,6 @@ top_250_qa*.json
 top250_tickets.*
 *.csv
 
-# Allow the fake sample file
+# Allow the fake sample files
 !dummy_data/sample_tickets.csv
+!dummy_data/sample_tickets_modified.csv
